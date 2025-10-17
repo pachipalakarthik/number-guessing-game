@@ -1,0 +1,42 @@
+body{
+    background-color: hsl(160, 33%, 98%);
+    margin-top: 10em;
+}
+form{
+    text-align: center;
+    background-color: hsl(0, 30%, 48%);
+    margin: auto;
+    padding: 25px;
+    max-width: 400px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 5px 5px 15px hsl(0, 2%, 13%);
+}
+#guessContainer{
+    
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 3em;
+   
+}
+#textBox{
+    text-align: center;
+    width: 50%;
+    font-size: 2rem;
+    border: 2px solid hsl(0, 15%, 16%);
+    border-radius: 4px;
+}
+#Myguess{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 10px;
+    font-size: 2rem;
+    background-color: rgb(13, 213, 9);
+    border: 2px solid;
+    border-radius: 15px;
+    
+    
+}
+#yourGuess{
+    font-size: 2rem;
+    
+
+}
